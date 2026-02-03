@@ -1,0 +1,23 @@
+{
+  "name": "js-star-patterns",
+  "version": "1.0.0",
+  "description": "Open source collection of star patterns in JavaScript",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "demo": "node demo.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "star-patterns",
+    "patterns",
+    "javascript",
+    "printing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
